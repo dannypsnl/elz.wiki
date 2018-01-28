@@ -35,14 +35,14 @@ fn +(lv: str, rv: str) -> str {
 
 // Template
 fn max<T>(lv, rv: T) -> T
-  where hasT @Op<(T, T) -> bool // Is a concept, hasT may have different name in real implement
+  where T: @Op<(T, T) -> bool
 {
   return lv < rv ? lv : rv
 }
 
 // More interesting, we can send normal value as template argument
-fn len<N>(from, to: Point<N>) -> num
-  where N is num // `is` is a operator
+fn len<n>(from, to: Point<n>) -> num
+  where n: num
 {
   return to - from
 }
