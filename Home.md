@@ -35,7 +35,7 @@ fn +(lv: str, rv: str) -> str {
 
 // Template
 fn max<T>(lv, rv: T) -> T
-  where T has @Op<(T, T) -> bool
+  where hasT @Op<(T, T) -> bool
 {
   return lv < rv ? lv : rv
 }
