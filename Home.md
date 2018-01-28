@@ -35,13 +35,13 @@ fn +(lv: str, rv: str) -> str {
 
 // Template
 fn max<T>(lv, rv: T) -> T
-  where has_type(@Op<(T, T) -> bool) // Is a concept, has_type may have different name in real implement
+  where hasT @Op<(T, T) -> bool // Is a concept, hasT may have different name in real implement
 {
   return lv < rv ? lv : rv
 }
 // More interesting, we can send primitive as template argument
 fn len<n>(from, to: Point<n>) -> num
-  where typeof(n) = num // typeof is a compile-time function
+  where n is num // `is` is a operator
 {
   return to - from
 }
