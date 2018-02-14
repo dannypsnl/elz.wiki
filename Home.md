@@ -27,7 +27,7 @@ fn add(lv: num, rv: num) -> num {
 add(1, 2) // work as your expected, 3
 
 // As Operator
-#[as(op)]
+#[op]
 fn +(lv: str, rv: str) -> str {
   return concat(lv, rv) // concat is function for this concept
 }
