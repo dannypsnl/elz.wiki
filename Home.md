@@ -13,7 +13,7 @@ And I think lots of people are.
 ```rust
 fn main() {
   let a: num = 1
-  let mut b = a // b = 2
+  let mut b = a // b = 1
   let c = a + b // c = 2
   b = 2 // mutable variable, no problem
   a = 2 // immutable variable, compile-time error
