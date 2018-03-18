@@ -11,12 +11,14 @@ And I think lots of people are.
 ## Quick Start
 ### Variable
 ```rust
-let a: num = 1
-let mut b = a // b = 2
-let c = a + b // c = 2
-b = 2 // mutable variable, no problem
-a = 2 // immutable variable, compile-time error
-b = "string" // b is a num, can't assign a string to it
+fn main() {
+  let a: num = 1
+  let mut b = a // b = 2
+  let c = a + b // c = 2
+  b = 2 // mutable variable, no problem
+  a = 2 // immutable variable, compile-time error
+  b = "string" // b is a num, can't assign a string to it
+}
 ```
 ### function
 ```rust
