@@ -12,18 +12,18 @@ And I think lots of people are.
 ### Variable
 ```rust
 fn main() {
-  let a: num = 1
+  let a: i32 = 1
   let mut b = a // b = 1
   let c = a + b // c = 2
   b = 2 // mutable variable, no problem
   a = 2 // immutable variable, compile-time error
-  b = "string" // b is a num, can't assign a string to it
+  b = "string" // b is a i32, can't assign a string to it
 }
 ```
 ### function
 ```rust
 // Normal function
-fn add(lv: num, rv: num) -> num {
+fn add(lv: i32, rv: i32) -> i32 {
   return lv + rv
 }
 add(1, 2) // work as your expected, 3
@@ -43,7 +43,7 @@ fn max<T>(lv, rv: T) -> T
 }
 
 // More interesting, we can send normal value as template argument
-fn len<n: num>(from, to: Point<n>) -> num {
+fn len<n: i32>(from, to: Point<n>) -> i32 {
   return to - from
 }
 // Of course, this example should put the concept on type Point, but for explaining, put in here.
