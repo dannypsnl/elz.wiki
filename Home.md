@@ -28,7 +28,7 @@ fn main() {
 }
 ```
 
-### function
+### Function
 
 ```rust
 // Normal function
@@ -58,7 +58,7 @@ fn len<n: i32>(from, to: Point<n>) -> i32 {
 // Of course, this example should put the concept on type Point, but for explaining, put in here.
 ```
 
-### array
+### Array
 
 In elz, Array represents low-level sequential memory block just like C.
 The to reason do this is easy. Because Elz wants an easy interface to low-level language!
