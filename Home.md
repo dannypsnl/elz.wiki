@@ -65,7 +65,7 @@ The to reason do this is easy. Because Elz wants an easy interface to low-level 
 
 Example:
 
-```
+```rust
 fn main() {
   let a: array<i32, 3> = [1, 2, 3]
   let b: array<i32, 5> = [0; 5]
