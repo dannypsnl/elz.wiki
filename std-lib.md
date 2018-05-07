@@ -50,7 +50,7 @@ Manage file operation
 
 ```rust
 fn main() {
-  let fd = fs::Open("./config.json") // return fs::File 
+  let fd = fs::open("./config.json") // return fs::File 
   fd.write() // io::Writer trait
 }
 ```
@@ -75,3 +75,7 @@ fn main() {
   }
 }
 ```
+
+## lib Math
+## lib OS
+## lib Log
