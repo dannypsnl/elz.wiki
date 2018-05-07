@@ -40,13 +40,13 @@ add(1, 2) // work as your expected, 3
 // As Operator
 @op
 fn +(lv: str, rv: str) -> str {
-  return concat(lv, rv) // concat is function for this concept
+  return c::strcat(lv, rv)
 }
 "a" + "b" // "ab"
 
 // Template
 fn max<T>(lv, rv: T) -> T
-  where hasT @Op<(T, T) -> bool
+  where < : (T, T) -> bool
 {
   return lv < rv ? lv : rv
 }
