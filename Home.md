@@ -74,7 +74,7 @@ fn main() {
 
 As you see, type array contains its length message. The reason to do this is for a much more strict type system.
 
-So an array's type is `array<element, len: i32>`.
+So an array's type is `[element; len: i32]`.
 
 The point at here is Elz consider any generic parameter is a type first unless you say that is others thing.
 
