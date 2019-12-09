@@ -1,14 +1,14 @@
 Welcome to the elz wiki!
 
-# Introduction
+### Introduction
 
 Why we have another programming language(aka. PL)?
-Because of I can't be satisfied with nowadays PL.
+Because I can't be satisfied with nowadays PL.
 And I think lots of people are.
 
-## Targets of elz
+#### Targets of elz
 
-- automatic memory management(but allow manual control when need)
+- automatic memory management
 - useful type system
 - simple module system
 - readable meta-programming
