@@ -1,4 +1,4 @@
-### Control flow in LLVM
+### Control flow
 
 ```llvm
 br i1 %cond, label %iftrue, label %iffalse
@@ -31,7 +31,7 @@ end:
 for elz code like:
 
 ```rust
-let e = 10
+e: int = 10
 match e {
   1 => {
     // pattern 1
